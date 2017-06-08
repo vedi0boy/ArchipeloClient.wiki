@@ -5,4 +5,5 @@ This is an advanced wiki to help Archipelo developers better understand how the 
 ## High level
 
 - [Event Handling](https://github.com/vedi0boy/ArchipeloClient/wiki/Event-Handling)
+- [Adding Items](https://github.com/vedi0boy/ArchipeloClient/wiki/Item-Adding)
 
