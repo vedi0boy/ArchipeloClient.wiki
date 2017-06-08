@@ -1,7 +1,7 @@
 This wiki page will show how to add in new items to the game. It will start by showing the bare essentials and then discuss how to add features to items that are unessential to make the item functional, but should still be added.
 
 ## Configuration file
-The first thing you should make is the configuration file. The configuration file is a ```json``` file containing settings for the item. If have not yet done so, it is recommended to read this short Wiki page to get started on writing JSON configurations. Here is a table of the possible settings:
+The first thing you should make is the configuration file. The configuration file is a ```json``` file containing settings for the item. If have not yet done so, it is recommended to read [this](https://github.com/vedi0boy/ArchipeloClient/wiki/Json-Configuration) short Wiki page to get started on writing JSON configurations. Here is a table of the possible settings:
 
 <table>
   <tr>
