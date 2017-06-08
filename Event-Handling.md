@@ -1,5 +1,3 @@
-# Event Handling
-
 The event system was created to allow the server's code to perform certain tasks when events occur. This allows us to perform tasks that may have nothing at all to do with the event triggerer.
 
 Ex: The PlayerStatsManager can handle an InventoryChangeEvent to update the player stats if the player's equipment inventory changes. Without the event system, such an operation would be much more difficult.
